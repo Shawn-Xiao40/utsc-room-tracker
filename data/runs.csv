@@ -2439,3 +2439,4 @@ observed_at_utc,days_fetched,n_slots,n_booked,n_changes,ok,error
 2026-12-28T21:30:19+00:00,0,0,0,0,0,grid returned zero slots - endpoint may have changed
 2026-12-28T22:00:39+00:00,0,0,0,0,0,grid returned zero slots - endpoint may have changed
 2026-12-28T22:30:37+00:00,0,0,0,0,0,grid returned zero slots - endpoint may have changed
+2026-12-28T23:00:22+00:00,0,0,0,0,0,grid returned zero slots - endpoint may have changed
